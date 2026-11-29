@@ -9,6 +9,8 @@ prompts:
   initial: initial
 tools:
   preset: standard
+  expose:
+    - contributions.received
 interface:
   tool_names: generic
   headless_continuation_version: v0.3
