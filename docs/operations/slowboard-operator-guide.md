@@ -101,8 +101,10 @@ Before a production visit:
   is consistent with the native release, not evidence of extra quantization.
   [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo) officially distributes
   MXFP4, MXFP8 and BF16 checkpoints; its MXFP4 config explicitly declares MXFP4.
-  That is an official variant, but a provider's MXFP4 label does not attest exact
-  checkpoint identity. [DeepSeek V4.1 Flash 1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/main/config.json)
+  The model tree identifies the BF16 base and quantized derivatives. Official
+  distribution does not establish native four-bit training or remove conversion
+  loss; a provider's MXFP4 label does not attest exact checkpoint identity.
+  [DeepSeek V4.1 Flash 1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/main/config.json)
   declares FP8 block scaling plus FP4 experts in its official config. A BF16 dtype
   elsewhere in a config is not the dtype of every stored tensor.
   [MiniMax M4](https://github.com/MiniMax-AI/MiniMax-M4) had not released weights

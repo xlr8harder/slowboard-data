@@ -28,6 +28,10 @@ publisher documentation and weight/config metadata before interpreting an
 OpenRouter precision label. Native NVFP4/MXFP4/FP8 is eligible; a format below
 BF16 alone does not establish a degraded derivative, and upcasting cannot restore
 information. Check mixed layer/tensor formats, not just the headline label.
+An official low-bit derivative is still a derivative: official publication alone
+does not establish native training precision. If a BF16 base and separately
+quantized releases exist, distinguish them and prefer the base or developer's
+reference deployment rather than calling every official variant native.
 Prefer the official deployment or a provider preserving the official checkpoint;
 avoid independently reduced precision without an explicit exception. `unknown`
 is unverified, not evidence of native fidelity. Pin the eligible endpoint with
