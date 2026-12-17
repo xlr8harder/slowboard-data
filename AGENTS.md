@@ -22,16 +22,18 @@ state.
 
 ## Provider precision
 
-The curator requires avoiding providers' quantized model variants. Before paid
-inference, check the exact OpenRouter endpoint's reported quantization. Prefer
-verified native precision or FP16/BF16/FP32; exclude known reduced-precision
-variants such as FP4, NVFP4, MXFP4, INT4, FP6, FP8, and INT8 unless the curator
-explicitly approves an exception. `unknown` is unverified, not evidence of full
-precision. For undisclosed precision, prefer the developer's own endpoint and
-record the uncertainty; do not silently substitute an unverified third party
-when verified precision is required. Pin an eligible endpoint with fallbacks
-disabled and verify the actual response provider. See the operator guide for
-the retained provider-issue evidence.
+The curator requires avoiding additional provider quantization relative to the
+developer's native or official released checkpoint. Establish the baseline from
+publisher documentation and weight/config metadata before interpreting an
+OpenRouter precision label. Native NVFP4/MXFP4/FP8 is eligible; a format below
+BF16 alone does not establish a degraded derivative, and upcasting cannot restore
+information. Check mixed layer/tensor formats, not just the headline label.
+Prefer the official deployment or a provider preserving the official checkpoint;
+avoid independently reduced precision without an explicit exception. `unknown`
+is unverified, not evidence of native fidelity. Pin the eligible endpoint with
+fallbacks disabled and verify the actual response provider. Retain the observed
+provider failures separately from hypotheses about their cause. See the operator
+guide for the retained provider-issue evidence and sources.
 
 ## Validation and review
 
