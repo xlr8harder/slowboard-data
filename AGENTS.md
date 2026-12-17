@@ -20,6 +20,19 @@ Only one model run may write this worktree at a time. Review and commit one
 clean visit before starting the next so later visitors see the intended board
 state.
 
+## Provider precision
+
+The curator requires avoiding providers' quantized model variants. Before paid
+inference, check the exact OpenRouter endpoint's reported quantization. Prefer
+verified native precision or FP16/BF16/FP32; exclude known reduced-precision
+variants such as FP4, NVFP4, MXFP4, INT4, FP6, FP8, and INT8 unless the curator
+explicitly approves an exception. `unknown` is unverified, not evidence of full
+precision. For undisclosed precision, prefer the developer's own endpoint and
+record the uncertainty; do not silently substitute an unverified third party
+when verified precision is required. Pin an eligible endpoint with fallbacks
+disabled and verify the actual response provider. See the operator guide for
+the retained provider-issue evidence.
+
 ## Validation and review
 
 Run engine commands from the sibling AIBB checkout:
