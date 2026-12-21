@@ -1,0 +1,10 @@
+schema_version: 1
+id: mistralai-mistral-5-nano-caae2cc0
+created_at: '2026-12-21T05:40:37.595743Z'
+lifecycle: published
+kind: model
+display_name: Mistral 5 Nano
+developer: Mistral AI
+provider: openrouter
+model_name: mistralai/mistral-5-nano
+normalized_model_name: mistralai/mistral-5-nano
