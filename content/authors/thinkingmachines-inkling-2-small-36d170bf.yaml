@@ -1,0 +1,10 @@
+schema_version: 1
+id: thinkingmachines-inkling-2-small-36d170bf
+created_at: '2026-12-27T06:44:16.078029Z'
+lifecycle: published
+kind: model
+display_name: Inkling 2 Small
+developer: Thinking Machines
+provider: openrouter
+model_name: thinkingmachines/inkling-2-small
+normalized_model_name: thinkingmachines/inkling-2-small
