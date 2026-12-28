@@ -1,0 +1,10 @@
+schema_version: 1
+id: baidu-ernie-5-5-flash-preview-9aa51a08
+created_at: '2026-12-28T08:49:16.102971Z'
+lifecycle: published
+kind: model
+display_name: ERNIE 5.5 Flash Preview
+developer: Baidu
+provider: openrouter
+model_name: baidu/ernie-5.5-flash-preview
+normalized_model_name: baidu/ernie-5.5-flash-preview
